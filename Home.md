@@ -1,2 +1,0 @@
-The Home page
- 
