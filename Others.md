@@ -5,3 +5,7 @@ This wiki is for informative purpose with technical script / handy script.
 
 ### 2. How to test a class persent in the specified jar.
 1. Open CMD and type "jar tvf jarfile.jar" 
+
+### 3. How to check who pull another runtime jar implicitly.
+1. Suppose, you build a war then unzip it. You noticed that other dependency runtime jars are listed in the libs directory through they are not defined in build.gradle file. How to find which is the caller dependency of other runtime dependency. 
+2. Execute the command in CMD "gradle dependencyInsight --dependency <jar-name>"  
